@@ -23,6 +23,25 @@ DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,vcs.zijieapi.com
 DOMAIN,tnc3-aliec2.zijieapi.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,pangle.cn
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
+DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-hl.snssdk.com
+DOMAIN-SUFFIX,pangolin-lf.snssdk.com
+DOMAIN-SUFFIX,pangolin-lq.snssdk.com
+DOMAIN-SUFFIX,panplayable-toutiao.com
+DOMAIN-SUFFIX,panplayable-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
+DOMAIN-SUFFIX,ads3-normal.zijieapi.com
+DOMAIN-SUFFIX,ads3-normal-hl.zijieapi.com
+DOMAIN-SUFFIX,ads5-normal.zijieapi.com
+DOMAIN-SUFFIX,ads5-normal-hl.zijieapi.com
+DOMAIN-SUFFIX,applog.zijieapi.com
+DOMAIN-SUFFIX,httpdns.volcengineapi.com
+DOMAIN-SUFFIX,sf6-ttcdn-tos.pstatp.com
+DOMAIN-SUFFIX,lf3-cdn-tos.bytegoofy.com
 
 # 腾讯 / 广点通 / 优量汇
 DOMAIN-SUFFIX,gdt.qq.com
@@ -40,6 +59,17 @@ DOMAIN,t.l.qq.com
 DOMAIN,wa.gtimg.com
 DOMAIN,wxsnsdy.wxs.qq.com
 DOMAIN,wxsnsdythumb.wxs.qq.com
+DOMAIN-SUFFIX,qzs.gdtimg.com
+DOMAIN-SUFFIX,tangram.qq.com
+DOMAIN-SUFFIX,x.adnet.qq.com
+DOMAIN-SUFFIX,c2.gdt.qq.com
+DOMAIN-SUFFIX,canvas-cdn.gdt.qq.com
+DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN-SUFFIX,beaconcdn.qq.com
+DOMAIN-SUFFIX,bsrv.qq.com
+DOMAIN-SUFFIX,mpush.qq.com
+DOMAIN-SUFFIX,trace.qq.com
+DOMAIN-SUFFIX,tcss.qq.com
 
 # 百度广告联盟
 DOMAIN-SUFFIX,union.baidu.com
@@ -66,6 +96,17 @@ DOMAIN,ulog-sdk.gifshow.com
 DOMAIN,cm.downloader.commercial.kuaishou.com
 DOMAIN,v.adukwai.com
 DOMAIN,p.adukwai.com
+DOMAIN-SUFFIX,unionimage.baidu.com
+DOMAIN-SUFFIX,cbjs.baidu.com
+DOMAIN-SUFFIX,drmcmm.baidu.com
+DOMAIN-SUFFIX,fclick.baidu.com
+DOMAIN-SUFFIX,fclog.baidu.com
+DOMAIN-SUFFIX,nsclick.baidu.com
+DOMAIN-SUFFIX,nsclickvideo.baidu.com
+DOMAIN-SUFFIX,pimlog.baidu.com
+DOMAIN-SUFFIX,bes-mtj.baidu.com
+DOMAIN-SUFFIX,bgg.baidu.com
+DOMAIN-SUFFIX,wangmeng.baidu.com
 
 # 阿里妈妈 / 淘宝 / 优酷
 DOMAIN-SUFFIX,alimama.com
@@ -78,6 +119,10 @@ DOMAIN,atanx2.alicdn.com
 DOMAIN,acs.m.taobao.com
 DOMAIN,val.atm.youku.com
 DOMAIN,ad.api.3g.youku.com
+DOMAIN-SUFFIX,a.alimama.cn
+DOMAIN-SUFFIX,nbsdk-baichuan.taobao.com
+DOMAIN-SUFFIX,baichuan-sdk.taobao.com
+DOMAIN-SUFFIX,audid-api.taobao.com
 
 # 小米广告
 DOMAIN,ad.xiaomi.com
@@ -121,59 +166,7 @@ DOMAIN-SUFFIX,cpatrk.net
 DOMAIN-SUFFIX,sensorsdata.cn
 DOMAIN-SUFFIX,growingio.com
 
-# 新增：字节跳动广告及追踪
-DOMAIN-SUFFIX,pangle.cn
-DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
-DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
-DOMAIN-SUFFIX,pangolin-hl.snssdk.com
-DOMAIN-SUFFIX,pangolin-lf.snssdk.com
-DOMAIN-SUFFIX,pangolin-lq.snssdk.com
-DOMAIN-SUFFIX,panplayable-toutiao.com
-DOMAIN-SUFFIX,panplayable-toutiao-b.com
-DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
-DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
-DOMAIN-SUFFIX,ads3-normal.zijieapi.com
-DOMAIN-SUFFIX,ads3-normal-hl.zijieapi.com
-DOMAIN-SUFFIX,ads5-normal.zijieapi.com
-DOMAIN-SUFFIX,ads5-normal-hl.zijieapi.com
-DOMAIN-SUFFIX,applog.zijieapi.com
-DOMAIN-SUFFIX,httpdns.volcengineapi.com
-DOMAIN-SUFFIX,sf6-ttcdn-tos.pstatp.com
-DOMAIN-SUFFIX,lf3-cdn-tos.bytegoofy.com
-
-# 新增：腾讯广告及追踪
-DOMAIN-SUFFIX,qzs.gdtimg.com
-DOMAIN-SUFFIX,tangram.qq.com
-DOMAIN-SUFFIX,x.adnet.qq.com
-DOMAIN-SUFFIX,c2.gdt.qq.com
-DOMAIN-SUFFIX,canvas-cdn.gdt.qq.com
-DOMAIN-SUFFIX,beacon.qq.com
-DOMAIN-SUFFIX,beaconcdn.qq.com
-DOMAIN-SUFFIX,bsrv.qq.com
-DOMAIN-SUFFIX,mpush.qq.com
-DOMAIN-SUFFIX,trace.qq.com
-DOMAIN-SUFFIX,tcss.qq.com
-
-# 新增：百度广告及追踪
-DOMAIN-SUFFIX,unionimage.baidu.com
-DOMAIN-SUFFIX,cbjs.baidu.com
-DOMAIN-SUFFIX,drmcmm.baidu.com
-DOMAIN-SUFFIX,fclick.baidu.com
-DOMAIN-SUFFIX,fclog.baidu.com
-DOMAIN-SUFFIX,nsclick.baidu.com
-DOMAIN-SUFFIX,nsclickvideo.baidu.com
-DOMAIN-SUFFIX,pimlog.baidu.com
-DOMAIN-SUFFIX,bes-mtj.baidu.com
-DOMAIN-SUFFIX,bgg.baidu.com
-DOMAIN-SUFFIX,wangmeng.baidu.com
-
-# 新增：阿里广告及追踪
-DOMAIN-SUFFIX,a.alimama.cn
-DOMAIN-SUFFIX,nbsdk-baichuan.taobao.com
-DOMAIN-SUFFIX,baichuan-sdk.taobao.com
-DOMAIN-SUFFIX,audid-api.taobao.com
-
-# 新增：友盟广告及数据追踪
+# 友盟广告及数据追踪
 DOMAIN-SUFFIX,aaid.umeng.com
 DOMAIN-SUFFIX,new-aaid.umeng.com
 DOMAIN-SUFFIX,ulogs.umeng.com
