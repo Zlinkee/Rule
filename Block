@@ -1,5 +1,7 @@
-# 广告联盟与追踪 · 共100条
 
+# 广告联盟与追踪
+
+# 字节跳动 / 巨量引擎 / 穿山甲
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
@@ -22,6 +24,8 @@ DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,vcs.zijieapi.com
 DOMAIN,tnc3-aliec2.zijieapi.com
+
+# 腾讯 / 广点通 / 优量汇
 DOMAIN-SUFFIX,gdt.qq.com
 DOMAIN-SUFFIX,e.qq.com
 DOMAIN-SUFFIX,adnet.qq.com
@@ -37,7 +41,8 @@ DOMAIN,t.l.qq.com
 DOMAIN,wa.gtimg.com
 DOMAIN,wxsnsdy.wxs.qq.com
 DOMAIN,wxsnsdythumb.wxs.qq.com
-DOMAIN,oth.eve.mdt.qq.com
+
+# 百度广告联盟
 DOMAIN-SUFFIX,union.baidu.com
 DOMAIN-SUFFIX,baidustatic.com
 DOMAIN,cpro.baidustatic.com
@@ -50,6 +55,8 @@ DOMAIN,als.baidu.com
 DOMAIN,wn.pos.baidu.com
 DOMAIN,cpro.baidu.com
 DOMAIN,eclick.baidu.com
+
+# 快手广告联盟
 DOMAIN-SUFFIX,adukwai.com
 DOMAIN-SUFFIX,e.kuaishou.com
 DOMAIN,open.e.kuaishou.com
@@ -60,6 +67,8 @@ DOMAIN,ulog-sdk.gifshow.com
 DOMAIN,cm.downloader.commercial.kuaishou.com
 DOMAIN,v.adukwai.com
 DOMAIN,p.adukwai.com
+
+# 阿里妈妈 / 淘宝 / 优酷
 DOMAIN-SUFFIX,alimama.com
 DOMAIN-SUFFIX,tanx.com
 DOMAIN,adash.m.taobao.com
@@ -70,20 +79,30 @@ DOMAIN,atanx2.alicdn.com
 DOMAIN,acs.m.taobao.com
 DOMAIN,val.atm.youku.com
 DOMAIN,ad.api.3g.youku.com
+
+# 小米广告
 DOMAIN,ad.xiaomi.com
 DOMAIN,sdkconfig.ad.xiaomi.com
 DOMAIN,api.ad.xiaomi.com
 DOMAIN,zeus.ad.xiaomi.com
+
+# OPPO / 真我广告
 DOMAIN,ads.oppomobile.com
 DOMAIN,adsfs.oppomobile.com
 DOMAIN,adx.ads.heytapmobi.com
 DOMAIN,bdapi-in-ads.realmemobile.com
+
+# vivo 广告
 DOMAIN,st-sdk.vivo.com.cn
 DOMAIN,adreq.vivo.com.cn
 DOMAIN,adsdk.vivo.com.cn
+
+# 华为 / 荣耀广告
 DOMAIN,adx-drcn.op.dbankcloud.cn
 DOMAIN,ppsadx-drcn.op.dbankcloud.cn
 DOMAIN,adx.ads.hihonorcloud.com
+
+# 第三方广告联盟
 DOMAIN-SUFFIX,sigmob.cn
 DOMAIN-SUFFIX,hubcloud.com.cn
 DOMAIN-SUFFIX,voiceads.cn
@@ -92,6 +111,8 @@ DOMAIN-SUFFIX,adintl.cn
 DOMAIN-SUFFIX,1rtb.com
 DOMAIN-SUFFIX,adwangmai.com
 DOMAIN-SUFFIX,yfanads.com
+
+# 数据统计 / 用户行为追踪
 DOMAIN-SUFFIX,reyun.com
 DOMAIN-SUFFIX,trackingio.com
 DOMAIN-SUFFIX,umeng.com
@@ -100,3 +121,63 @@ DOMAIN-SUFFIX,talkingdata.com
 DOMAIN-SUFFIX,cpatrk.net
 DOMAIN-SUFFIX,sensorsdata.cn
 DOMAIN-SUFFIX,growingio.com
+
+# 新增：字节跳动广告及追踪
+DOMAIN-SUFFIX,pangle.cn
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
+DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
+DOMAIN-SUFFIX,pangolin-hl.snssdk.com
+DOMAIN-SUFFIX,pangolin-lf.snssdk.com
+DOMAIN-SUFFIX,pangolin-lq.snssdk.com
+DOMAIN-SUFFIX,panplayable-toutiao.com
+DOMAIN-SUFFIX,panplayable-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
+DOMAIN-SUFFIX,ads3-normal.zijieapi.com
+DOMAIN-SUFFIX,ads3-normal-hl.zijieapi.com
+DOMAIN-SUFFIX,ads5-normal.zijieapi.com
+DOMAIN-SUFFIX,ads5-normal-hl.zijieapi.com
+DOMAIN-SUFFIX,applog.zijieapi.com
+DOMAIN-SUFFIX,httpdns.volcengineapi.com
+DOMAIN-SUFFIX,sf6-ttcdn-tos.pstatp.com
+DOMAIN-SUFFIX,lf3-cdn-tos.bytegoofy.com
+
+# 新增：腾讯广告及追踪
+DOMAIN-SUFFIX,qzs.gdtimg.com
+DOMAIN-SUFFIX,tangram.qq.com
+DOMAIN-SUFFIX,x.adnet.qq.com
+DOMAIN-SUFFIX,c2.gdt.qq.com
+DOMAIN-SUFFIX,canvas-cdn.gdt.qq.com
+DOMAIN-SUFFIX,beacon.qq.com
+DOMAIN-SUFFIX,beaconcdn.qq.com
+DOMAIN-SUFFIX,bsrv.qq.com
+DOMAIN-SUFFIX,mpush.qq.com
+DOMAIN-SUFFIX,trace.qq.com
+DOMAIN-SUFFIX,tcss.qq.com
+
+# 新增：百度广告及追踪
+DOMAIN-SUFFIX,unionimage.baidu.com
+DOMAIN-SUFFIX,cbjs.baidu.com
+DOMAIN-SUFFIX,drmcmm.baidu.com
+DOMAIN-SUFFIX,fclick.baidu.com
+DOMAIN-SUFFIX,fclog.baidu.com
+DOMAIN-SUFFIX,nsclick.baidu.com
+DOMAIN-SUFFIX,nsclickvideo.baidu.com
+DOMAIN-SUFFIX,pimlog.baidu.com
+DOMAIN-SUFFIX,bes-mtj.baidu.com
+DOMAIN-SUFFIX,bgg.baidu.com
+DOMAIN-SUFFIX,wangmeng.baidu.com
+
+# 新增：阿里广告及追踪
+DOMAIN-SUFFIX,a.alimama.cn
+DOMAIN-SUFFIX,nbsdk-baichuan.taobao.com
+DOMAIN-SUFFIX,baichuan-sdk.taobao.com
+DOMAIN-SUFFIX,audid-api.taobao.com
+
+# 新增：友盟广告及数据追踪
+DOMAIN-SUFFIX,aaid.umeng.com
+DOMAIN-SUFFIX,new-aaid.umeng.com
+DOMAIN-SUFFIX,ulogs.umeng.com
+DOMAIN-SUFFIX,cnlogs.umeng.com
+DOMAIN-SUFFIX,oc.umeng.com
+DOMAIN-SUFFIX,ccs.umeng.com
